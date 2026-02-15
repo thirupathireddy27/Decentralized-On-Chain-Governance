@@ -1,0 +1,44 @@
+version: '3.8'
+services:
+  hardhat-node:
+    build:
+      context: .
+      dockerfile: Dockerfile.hardhat
+    ports:
+      - "8545:8545"
+    networks:
+      - governance-net
+    volumes:
+      - ./artifacts:/app/artifacts
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://127.0.0.1:8545" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_RPC_URL=http://hardhat-node:8545
+    volumes:
+      - ./artifacts:/app/artifacts
+    depends_on:
+      hardhat-node:
+        condition: service_healthy
+    networks:
+      - governance-net
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://127.0.0.1:3000" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+networks:
+  governance-net:
+    driver: bridge

@@ -1,0 +1,10 @@
+[1m[31mDeclarationError:[39m[22m Function "mcopy" not found.
+  --> @openzeppelin/contracts/utils/Bytes.sol:95:13:
+   |
+95 |             mcopy(add(result, 0x20), add(add(buffer, 0x20), start), sub(end, start))
+   |             ^^^^^
+
+
+[31m[1mError[22m[39m [31m[1mHH600:[22m[39m Compilation failed
+
+For more info go to https://v2.hardhat.org/HH600 or run Hardhat with --show-stack-traces

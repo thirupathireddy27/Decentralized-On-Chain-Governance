@@ -1,0 +1,18 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+RUN apk add --no-cache curl wget
+
+COPY package*.json ./
+
+RUN npm install
+
+COPY . .
+
+# Ensure Next.js listens on all interfaces
+ENV HOSTNAME "0.0.0.0"
+
+EXPOSE 3000
+
+CMD ["npm", "run", "dev"]

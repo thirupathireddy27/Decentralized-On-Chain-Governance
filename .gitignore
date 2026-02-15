@@ -1,0 +1,11 @@
+node_modules
+/artifacts
+/cache
+/coverage
+/typechain-types
+.env
+.DS_Store
+*.log
+deployment_addresses.json
+frontend/.next
+frontend/node_modules

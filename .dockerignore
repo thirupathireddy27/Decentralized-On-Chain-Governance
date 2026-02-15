@@ -1,0 +1,8 @@
+node_modules
+frontend/node_modules
+.git
+artifacts
+cache
+test_output.txt
+compile_error*.txt
+install_error.txt

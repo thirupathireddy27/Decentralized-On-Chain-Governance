@@ -1,0 +1,51 @@
+
+
+  Governance System
+    1) Should allow proposal creation with standard voting
+    2) Should enforce proposal threshold
+    Quadratic Voting
+      3) Should calculate cost correctly and transfer tokens
+
+
+  0 passing (936ms)
+  3 failing
+
+  1) Governance System
+       Should allow proposal creation with standard voting:
+     TypeError: ambiguous function description (i.e. matches "propose(address[],uint256[],bytes[],string)", "propose(address[],uint256[],bytes[],string,uint8)") (argument="key", value="propose", code=INVALID_ARGUMENT, version=6.16.0)
+      at makeError (node_modules\ethers\src.ts\utils\errors.ts:691:21)
+      at assert (node_modules\ethers\src.ts\utils\errors.ts:719:25)
+      at assertArgument (node_modules\ethers\src.ts\utils\errors.ts:731:5)
+      at Interface.#getFunction (node_modules\ethers\src.ts\abi\interface.ts:523:31)
+      at Interface.getFunction (node_modules\ethers\src.ts\abi\interface.ts:568:33)
+      at getFragment (node_modules\ethers\src.ts\contract\contract.ts:269:45)
+      at Proxy.propose (node_modules\ethers\src.ts\contract\contract.ts:350:26)
+      at Context.<anonymous> (test\GovernorTest.js:36:35)
+
+  2) Governance System
+       Should enforce proposal threshold:
+     TypeError: ambiguous function description (i.e. matches "propose(address[],uint256[],bytes[],string)", "propose(address[],uint256[],bytes[],string,uint8)") (argument="key", value="propose", code=INVALID_ARGUMENT, version=6.16.0)
+      at makeError (node_modules\ethers\src.ts\utils\errors.ts:691:21)
+      at assert (node_modules\ethers\src.ts\utils\errors.ts:719:25)
+      at assertArgument (node_modules\ethers\src.ts\utils\errors.ts:731:5)
+      at Interface.#getFunction (node_modules\ethers\src.ts\abi\interface.ts:523:31)
+      at Interface.getFunction (node_modules\ethers\src.ts\abi\interface.ts:568:33)
+      at getFragment (node_modules\ethers\src.ts\contract\contract.ts:269:45)
+      at Proxy.propose (node_modules\ethers\src.ts\contract\contract.ts:350:26)
+      at Context.<anonymous> (test\GovernorTest.js:49:37)
+
+  3) Governance System
+       Quadratic Voting
+         Should calculate cost correctly and transfer tokens:
+     TypeError: ambiguous function description (i.e. matches "propose(address[],uint256[],bytes[],string)", "propose(address[],uint256[],bytes[],string,uint8)") (argument="key", value="propose", code=INVALID_ARGUMENT, version=6.16.0)
+      at makeError (node_modules\ethers\src.ts\utils\errors.ts:691:21)
+      at assert (node_modules\ethers\src.ts\utils\errors.ts:719:25)
+      at assertArgument (node_modules\ethers\src.ts\utils\errors.ts:731:5)
+      at Interface.#getFunction (node_modules\ethers\src.ts\abi\interface.ts:523:31)
+      at Interface.getFunction (node_modules\ethers\src.ts\abi\interface.ts:568:33)
+      at getFragment (node_modules\ethers\src.ts\contract\contract.ts:269:45)
+      at Proxy.propose (node_modules\ethers\src.ts\contract\contract.ts:350:26)
+      at Context.<anonymous> (test\GovernorTest.js:58:39)
+
+
+
